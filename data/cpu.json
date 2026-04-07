@@ -1,0 +1,5254 @@
+[
+  {
+    "name": "AMD Ryzen 7 9800X3D 4.7 GHz 8-Core Processor",
+    "url": "/product/fPyH99/amd-ryzen-7-9800x3d-47-ghz-8-core-processor-100-1000001084wof",
+    "product_id": "fPyH99",
+    "category": "cpu",
+    "rating": "User Ratings(406 Ratings, 5.0 Average)5 Star96%4 Star4%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-1000001084WOFAMD Ryzen 7 9800X3D100-100001084WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.7 GHz",
+      "Performance Core Boost Clock": "5.2 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$464.00",
+        "final_price": "$464.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DKFMSMYK?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$464.00",
+        "final_price": "$464.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-7-9000-series-ryzen-7-9800x3d-granite-ridge-zen-5-socket-am5-desktop-cpu-processor/p/N82E16819113877?item=N82E16819113877"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$469.00",
+        "final_price": "$469.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/13796603933"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$469.99",
+        "final_price": "$469.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1859346-REG/amd_100_100001084wof_ryzen_7_9800x3d_am5.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Abt",
+        "base_price": "$479.00",
+        "final_price": "$479.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.abt.com/AMD-Ryzen-7-9800X3D-Gaming-Processor-for-Desktops-100100001084WOF/p/216245.html"
+      },
+      {
+        "vendor": "Best Buy",
+        "base_price": "$479.00",
+        "final_price": "$479.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://api.bestbuy.com/click/-/6606318/pdp?IPID=79301"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$628.03",
+        "final_price": "$628.03",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F73232-amd-ryzen-7-9800x3d-processor-4-7-ghz-104-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 7800X3D 4.2 GHz 8-Core Processor",
+    "url": "/product/3hyH99/amd-ryzen-7-7800x3d-42-ghz-8-core-processor-100-100000910wof",
+    "product_id": "3hyH99",
+    "category": "cpu",
+    "rating": "User Ratings(637 Ratings, 5.0 Average)5 Star96%4 Star4%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000910WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$368.99",
+        "final_price": "$368.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BTZB7F88?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$399.00",
+        "final_price": "$399.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/2226109262"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$416.00",
+        "final_price": "$416.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-7-7800x3d-ryzen-7-7000-series-raphael-zen-4-socket-am5/p/N82E16819113793?item=N82E16819113793"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$439.99",
+        "final_price": "$439.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1753575-REG/amd_100_100000910wof_ryzen_7_7800x3d_4_2.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$507.55",
+        "final_price": "$507.55",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F42715-amd-ryzen-7-7800x3d-4-2ghz-5-0-ghz-8-core-am5-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 9600X 3.9 GHz 6-Core Processor",
+    "url": "/product/4r4Zxr/amd-ryzen-5-9600x-39-ghz-6-core-processor-100-100001405wof",
+    "product_id": "4r4Zxr",
+    "category": "cpu",
+    "rating": "User Ratings(124 Ratings, 4.9 Average)5 Star93%4 Star7%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001405WOF",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.9 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$187.99",
+        "final_price": "$187.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NN6TM7?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$189.00",
+        "final_price": "$189.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/8880762821"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$220.00",
+        "final_price": "$220.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-5-9000-series-ryzen-5-9600x-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113844?item=N82E16819113844"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$242.88",
+        "final_price": "$242.88",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69676-amd-ryzen-5-9600x-processor-3-9-ghz-38-mb-l2-l3-box.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$279.00",
+        "final_price": "$279.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834129-REG/amd_100_100001405wof_ryzen_5_9600x.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5500 3.6 GHz 6-Core Processor",
+    "url": "/product/yq2WGX/amd-ryzen-5-5500-36-ghz-6-core-processor-100-100000457box",
+    "product_id": "yq2WGX",
+    "category": "cpu",
+    "rating": "User Ratings(93 Ratings, 4.7 Average)5 Star69%4 Star29%3 Star2%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000457BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$86.99",
+        "final_price": "$86.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09VCJ171S?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$89.00",
+        "final_price": "$89.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-5-5000-series-ryzen-5-5500-cezanne-socket-am4-desktop-cpu-processor/p/N82E16819113737?item=N82E16819113737"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$126.04",
+        "final_price": "$126.04",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F39604-amd-ryzen-5-5500-3-6ghz-6-core-am4-desktop-processor-with-wraith-stealth-cooler.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$159.00",
+        "final_price": "$159.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1695218-REG/amd_100_100000457box_ryzen_5_5500_3_6.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 9950X3D 4.3 GHz 16-Core Processor",
+    "url": "/product/Pk62FT/amd-ryzen-9-9950x3d-43-ghz-16-core-processor-100-100000719wof",
+    "product_id": "Pk62FT",
+    "category": "cpu",
+    "rating": "User Ratings(65 Ratings, 4.9 Average)5 Star94%4 Star5%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000719WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "4.3 GHz",
+      "Performance Core Boost Clock": "5.7 GHz",
+      "L2 Cache": "16 MB",
+      "L3 Cache": "128 MB",
+      "TDP": "170 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$675.59",
+        "final_price": "$675.59",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DVZSG8D5?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$675.59",
+        "final_price": "$675.59",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1878570-REG/amd_ryzen_9_9950x3d_4_4.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$699.00",
+        "final_price": "$699.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-9000-series-ryzen-9-9950x3d-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113884?item=N82E16819113884"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$889.24",
+        "final_price": "$889.24",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F74370-amd-ryzen-9-9950x3d-processor-4-3-ghz-144-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7600X 4.7 GHz 6-Core Processor",
+    "url": "/product/66C48d/amd-ryzen-5-7600x-47-ghz-6-core-processor-100-100000593wof",
+    "product_id": "66C48d",
+    "category": "cpu",
+    "rating": "User Ratings(345 Ratings, 4.8 Average)5 Star84%4 Star16%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000593WOF",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4.7 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$176.99",
+        "final_price": "$176.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BBJDS62N?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$199.00",
+        "final_price": "$199.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/1693068603"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$210.00",
+        "final_price": "$210.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-5-7600x-ryzen-5-7000-series-raphael-zen-4-socket-am5/p/N82E16819113770?item=N82E16819113770"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$272.92",
+        "final_price": "$272.92",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F41848-amd-ryzen-5-7600x-4-7ghz-6-core-am5-desktop-processor-boxed.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$299.00",
+        "final_price": "$299.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1723471-REG/amd_100_100000593wof_ryzen_5_7600x_six_core.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5600 3.5 GHz 6-Core Processor",
+    "url": "/product/PgcG3C/amd-ryzen-5-5600-36-ghz-6-core-processor-100-100000927box",
+    "product_id": "PgcG3C",
+    "category": "cpu",
+    "rating": "User Ratings(190 Ratings, 4.9 Average)5 Star94%4 Star6%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000927BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.5 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$148.00",
+        "final_price": "$148.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09VCHR1VH?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$168.99",
+        "final_price": "$168.99",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F39612-amd-ryzen-5-5600-3-5-ghz-six-core-am4-desktop-processor.html"
+      },
+      {
+        "vendor": "GameStop",
+        "base_price": "$170.97",
+        "final_price": "$170.97",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.gamestop.com/pc-gaming/pc-components/cpu/products/amd-ryzen-5-5600-processor-6-core-12-threads-up-to-4.4-ghz-am4/341868.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$194.99",
+        "final_price": "$194.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1695217-REG/amd_100_100000927box_ryzen_5_5600_3_5.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 7700X 4.5 GHz 8-Core Processor",
+    "url": "/product/WfqPxr/amd-ryzen-7-7700x-45-ghz-8-core-processor-100-100000591wof",
+    "product_id": "WfqPxr",
+    "category": "cpu",
+    "rating": "User Ratings(218 Ratings, 4.9 Average)5 Star86%4 Star13%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000591WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.5 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$249.35",
+        "final_price": "$249.35",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BBHHT8LY?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$249.35",
+        "final_price": "$249.35",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-7-7700x-ryzen-7-7000-series-raphael-zen-4-socket-am5/p/N82E16819113768?item=N82E16819113768"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$354.78",
+        "final_price": "$354.78",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F41849-amd-ryzen-7-7700x-4-5ghz-8-core-am5-desktop-processor-boxed.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$399.00",
+        "final_price": "$399.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1723470-REG/amd_100_100000591wof_ryzen_7_7700x_4_5.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5600X 3.7 GHz 6-Core Processor",
+    "url": "/product/g94BD3/amd-ryzen-5-5600x-37-ghz-6-core-processor-100-100000065box",
+    "product_id": "g94BD3",
+    "category": "cpu",
+    "rating": "User Ratings(725 Ratings, 4.9 Average)5 Star91%4 Star9%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000065BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "GameStop",
+        "base_price": "$165.98",
+        "final_price": "$165.98",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.gamestop.com/pc-gaming/pc-components/cpu/products/amd-ryzen-5-5600x-processor-6-core-12-threads-up-to-4.6-ghz-am4/341858.html"
+      },
+      {
+        "vendor": "Amazon",
+        "base_price": "$178.80",
+        "final_price": "$178.80",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B08166SLDF?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$203.92",
+        "final_price": "$203.92",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F32565-amd-ryzen-5-5600x-3-7ghz-32mb-l3-am4-cpu-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 9700X 3.8 GHz 8-Core Processor",
+    "url": "/product/YMzXsY/amd-ryzen-7-9700x-38-ghz-8-core-processor-100-100001404wof",
+    "product_id": "YMzXsY",
+    "category": "cpu",
+    "rating": "User Ratings(116 Ratings, 4.9 Average)5 Star90%4 Star9%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001404WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "5.5 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$304.99",
+        "final_price": "$304.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NMDNNX?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$339.00",
+        "final_price": "$339.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-7-9000-series-ryzen-7-9700x-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113843?item=N82E16819113843"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$349.00",
+        "final_price": "$349.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834128-REG/amd_100_100001404wof_ryzen_7_9700x.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$390.06",
+        "final_price": "$390.06",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69677-amd-ryzen-7-9700x-processor-3-8-ghz-40-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 9850X3D 4.7 GHz 8-Core Processor",
+    "url": "/product/WKDnTW/amd-ryzen-7-9850x3d-47-ghz-8-core-processor-100-100001973wof",
+    "product_id": "WKDnTW",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 4.7 Average)5 Star67%4 Star33%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001973WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.7 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$499.00",
+        "final_price": "$499.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0G8JMLXNQ?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$499.00",
+        "final_price": "$499.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1944461-REG/amd_100_100001973wof_ryzen_7_9850x3d_4_7.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$499.00",
+        "final_price": "$499.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-7-9850x3d-ryzen-7-9000-series-granite-ridge-socket-am5-desktop-processor/p/N82E16819113934?item=N82E16819113934"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$499.00",
+        "final_price": "$499.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/19435522691"
+      },
+      {
+        "vendor": "Best Buy",
+        "base_price": "$499.99",
+        "final_price": "$499.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://api.bestbuy.com/click/-/6669037/pdp?IPID=79301"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$636.43",
+        "final_price": "$636.43",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F76849-amd-ryzen-7-9850x3d-processor-4-7-ghz-96-mb-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5800X 3.8 GHz 8-Core Processor",
+    "url": "/product/qtvqqs/amd-ryzen-7-5800x-38-ghz-8-core-processor-100-100000063wof",
+    "product_id": "qtvqqs",
+    "category": "cpu",
+    "rating": "User Ratings(361 Ratings, 4.8 Average)5 Star84%4 Star15%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000063WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$231.40",
+        "final_price": "$231.40",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0815XFSGK?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$250.51",
+        "final_price": "$250.51",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F32564-amd-ryzen-7-5800x-3-8ghz-l3-am4-cpu-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5700X 3.4 GHz 8-Core Processor",
+    "url": "/product/JmhFf7/amd-ryzen-7-5700x-34-ghz-8-core-processor-100-100000926wof",
+    "product_id": "JmhFf7",
+    "category": "cpu",
+    "rating": "User Ratings(129 Ratings, 4.9 Average)5 Star90%4 Star8%3 Star2%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000926WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "GameStop",
+        "base_price": "$199.97",
+        "final_price": "$199.97",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.gamestop.com/pc-gaming/pc-components/cpu/products/amd-ryzen-7-5700x-processor-8-core-16-threads-up-to-4.6-ghz-am4/341869.html"
+      },
+      {
+        "vendor": "Amazon",
+        "base_price": "$210.01",
+        "final_price": "$210.01",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09VCHQHZ6?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$242.48",
+        "final_price": "$242.48",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F39600-amd-ryzen-7-5700x-3-4-ghz-8-core-am4-desktop-cpu-processor.html"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$279.99",
+        "final_price": "$279.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/765713065"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$299.00",
+        "final_price": "$299.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1695216-REG/amd_100_100000926wof_ryzen_7_5700x_3_4.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-14700K 3.4 GHz 20-Core Processor",
+    "url": "/product/BmWJ7P/intel-core-i7-14700k-34-ghz-20-core-processor-bx8071514700k",
+    "product_id": "BmWJ7P",
+    "category": "cpu",
+    "rating": "User Ratings(49 Ratings, 4.7 Average)5 Star76%4 Star22%3 Star0%2 Star2%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "20",
+      "Thread Count": "28",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "Efficiency Core Clock": "2.5 GHz",
+      "Efficiency Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "28 MB",
+      "L3 Cache": "33 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$339.79",
+        "final_price": "$339.79",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781467-REG/intel_bx8071514700k_core_i7_14700k_20_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Best Buy",
+        "base_price": "$339.99",
+        "final_price": "$339.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://api.bestbuy.com/click/-/6560420/pdp?IPID=79301"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$361.99",
+        "final_price": "$361.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i7-14th-gen-core-i7-14700k-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118466?item=N82E16819118466"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-12400F 2.5 GHz 6-Core Processor",
+    "url": "/product/pQNxFT/intel-core-i5-12400f-25-ghz-6-core-processor-bx8071512400f",
+    "product_id": "pQNxFT",
+    "category": "cpu",
+    "rating": "User Ratings(106 Ratings, 4.8 Average)5 Star87%4 Star12%3 Star0%2 Star1%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "2.5 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "7.5 MB",
+      "L3 Cache": "18 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$149.00",
+        "final_price": "$149.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09NPJRDGD?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$213.25",
+        "final_price": "$213.25",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F40756-intel-core-i5-12400f-alder-lake-cpu-lga-1700-2-5-ghz-6-core-65w-18mb-cache-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 9900X 4.4 GHz 12-Core Processor",
+    "url": "/product/Z6GhP6/amd-ryzen-9-9900x-44-ghz-12-core-processor-100-100000662wof",
+    "product_id": "Z6GhP6",
+    "category": "cpu",
+    "rating": "User Ratings(49 Ratings, 4.9 Average)5 Star94%4 Star6%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000662WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "4.4 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$435.28",
+        "final_price": "$435.28",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NN87T8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$435.28",
+        "final_price": "$435.28",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/8875755088"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$439.00",
+        "final_price": "$439.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-9000-series-ryzen-9-9900x-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113842?item=N82E16819113842"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$449.99",
+        "final_price": "$449.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834126-REG/amd_100_100000662wof_ryzen_9_9900x.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$521.16",
+        "final_price": "$521.16",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69680-amd-ryzen-9-9900x-processor-4-4-ghz-76-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5800XT 3.8 GHz 8-Core Processor",
+    "url": "/product/fN88TW/amd-ryzen-7-5800xt-38-ghz-8-core-processor-100-100001582box",
+    "product_id": "fN88TW",
+    "category": "cpu",
+    "rating": "User Ratings(12 Ratings, 4.9 Average)5 Star92%4 Star8%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001582BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4.8 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$239.00",
+        "final_price": "$239.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NNDQ92?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$244.00",
+        "final_price": "$244.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834132-REG/amd_100_100001582box_ryzen_7_5800xt_3_8.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$339.82",
+        "final_price": "$339.82",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69693-amd-ryzen-7-5800xt-processor-3-8-ghz-36-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 3600 3.6 GHz 6-Core Processor",
+    "url": "/product/9nm323/amd-ryzen-5-3600-36-thz-6-core-processor-100-100000031box",
+    "product_id": "9nm323",
+    "category": "cpu",
+    "rating": "User Ratings(1195 Ratings, 4.9 Average)5 Star92%4 Star8%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 5 3600100-100000031BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Matisse",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 7 265K 3.9 GHz 20-Core Processor",
+    "url": "/product/mBsV3C/intel-core-ultra-7-265k-39-ghz-20-core-processor-bx80768265k",
+    "product_id": "mBsV3C",
+    "category": "cpu",
+    "rating": "User Ratings(26 Ratings, 4.9 Average)5 Star92%4 Star4%3 Star4%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768265K",
+      "Series": "Intel Core Ultra 7",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "20",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.9 GHz",
+      "Performance Core Boost Clock": "5.5 GHz",
+      "Efficiency Core Clock": "3.3 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "36 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$283.99",
+        "final_price": "$283.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DFK2MH2D?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$319.99",
+        "final_price": "$319.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1852496-REG/intel_bx80768265k_core_ultra_7_265k.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$319.99",
+        "final_price": "$319.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-7-265k-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118506?item=N82E16819118506"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$429.85",
+        "final_price": "$429.85",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F72609-intel-core-ultra-7-265k-processor-30-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7500F 3.7 GHz 6-Core OEM/Tray Processor",
+    "url": "/product/ms4Zxr/amd-ryzen-5-7500f-37-ghz-6-core-oemtray-processor-100-000000597",
+    "product_id": "ms4Zxr",
+    "category": "cpu",
+    "rating": "User Ratings(30 Ratings, 4.9 Average)5 Star87%4 Star13%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-000000597",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "OEM/Tray",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "MemoryC",
+        "base_price": "$155.94",
+        "final_price": "$155.94",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F76009-amd-ryzen-5-7500f-processor-3-7-ghz-32-mb-l3-tray.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-14900K 3.2 GHz 24-Core Processor",
+    "url": "/product/ZLjRsY/intel-core-i9-14900k-32-ghz-24-core-processor-bx8071514900k",
+    "product_id": "ZLjRsY",
+    "category": "cpu",
+    "rating": "User Ratings(42 Ratings, 4.7 Average)5 Star83%4 Star10%3 Star3%2 Star2%1 Star2%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514900K",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "24",
+      "Thread Count": "32",
+      "Performance Core Clock": "3.2 GHz",
+      "Performance Core Boost Clock": "6 GHz",
+      "Efficiency Core Clock": "2.4 GHz",
+      "Efficiency Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "32 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$468.99",
+        "final_price": "$468.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CGJDKLB8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$468.99",
+        "final_price": "$468.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781469-REG/intel_bx8071514900k_core_i9_14900k_24_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$519.99",
+        "final_price": "$489.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i9-14th-gen-core-i9-14900k-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118462?item=N82E16819118462"
+      },
+      {
+        "vendor": "Best Buy",
+        "base_price": "$499.99",
+        "final_price": "$499.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://api.bestbuy.com/click/-/6560418/pdp?IPID=79301"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 9 285K 3.7 GHz 24-Core Processor",
+    "url": "/product/VHYRsY/intel-core-ultra-9-285k-37-ghz-24-core-processor-bx80768285k",
+    "product_id": "VHYRsY",
+    "category": "cpu",
+    "rating": "User Ratings(9 Ratings, 4.7 Average)5 Star67%4 Star33%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768285K",
+      "Series": "Intel Core Ultra 9",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "24",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "5.7 GHz",
+      "Efficiency Core Clock": "3.2 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "40 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$549.99",
+        "final_price": "$549.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DFKC99VL?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$557.00",
+        "final_price": "$557.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-9-285k-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118505?item=N82E16819118505"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$559.77",
+        "final_price": "$559.77",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1852498-REG/intel_bx80768285k_core_ultra_9_285k.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$780.74",
+        "final_price": "$780.74",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F74475-intel-core-ultra-9-285k-processor-36-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Threadripper 3990X 2.9 GHz 64-Core Processor",
+    "url": "/product/KWmFf7/amd-threadripper-3990x-29-ghz-64-core-processor-100-100000163wof",
+    "product_id": "KWmFf7",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000163WOF",
+      "Series": "AMD Threadripper",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Castle Peak",
+      "Socket": "sTRX4",
+      "Core Count": "64",
+      "Thread Count": "128",
+      "Performance Core Clock": "2.9 GHz",
+      "Performance Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "32 MB",
+      "L3 Cache": "256 MB",
+      "TDP": "280 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "1024 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$2500.00",
+        "final_price": "$2500.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0815SBQ9W?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7600 3.8 GHz 6-Core Processor",
+    "url": "/product/yXmmP6/amd-ryzen-5-7600-38-ghz-6-core-processor-100-100001015box",
+    "product_id": "yXmmP6",
+    "category": "cpu",
+    "rating": "User Ratings(200 Ratings, 4.9 Average)5 Star88%4 Star12%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001015BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "5.1 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$207.29",
+        "final_price": "$207.29",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BMQJWBDM?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$229.00",
+        "final_price": "$229.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1741657-REG/amd_100_100001015box_ryzen_5_7600_six_core.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$233.49",
+        "final_price": "$233.49",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F42461-amd-ryzen-5-7600-3-8ghz-5-1-turbo-6-core-am5-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5800X3D 3.4 GHz 8-Core Processor",
+    "url": "/product/CZ3gXL/amd-ryzen-7-5800x3d-34-ghz-8-core-processor-100-100000651wof",
+    "product_id": "CZ3gXL",
+    "category": "cpu",
+    "rating": "User Ratings(129 Ratings, 5.0 Average)5 Star97%4 Star2%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000651WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer-X",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "4.5 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "GameStop",
+        "base_price": "$199.97",
+        "final_price": "$199.97",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.gamestop.com/pc-gaming/pc-components/cpu/products/amd-ryzen-7-5800x3d-processor-8-core-16-threads-up-to-4.5-ghz-am4/341864.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 7900X 4.7 GHz 12-Core Processor",
+    "url": "/product/bwxRsY/amd-ryzen-9-7900x-47-ghz-12-core-processor-100-100000589wof",
+    "product_id": "bwxRsY",
+    "category": "cpu",
+    "rating": "User Ratings(102 Ratings, 4.9 Average)5 Star88%4 Star12%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000589WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "4.7 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "170 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$295.00",
+        "final_price": "$295.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BBJ59WJ4?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$359.00",
+        "final_price": "$359.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-7900x-ryzen-9-7000-series-raphael-zen-4-socket-am5/p/N82E16819113769?item=N82E16819113769"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$408.55",
+        "final_price": "$408.55",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F41850-amd-ryzen-9-7900x-4-7ghz-12-core-am5-desktop-processor-boxed.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$549.00",
+        "final_price": "$549.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1723469-REG/amd_100_100000589wof_ryzen_9_7900x_4_7.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-12600KF 3.7 GHz 10-Core Processor",
+    "url": "/product/Tk8bt6/intel-core-i5-12600kf-37-ghz-6-core-processor-bx8071512600kf",
+    "product_id": "Tk8bt6",
+    "category": "cpu",
+    "rating": "User Ratings(96 Ratings, 4.8 Average)5 Star83%4 Star17%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512600KF",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "10",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "Efficiency Core Clock": "2.8 GHz",
+      "Efficiency Core Boost Clock": "3.6 GHz",
+      "L2 Cache": "9.5 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$159.97",
+        "final_price": "$159.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09FXFJW2F?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$159.99",
+        "final_price": "$159.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1667036-REG/intel_bx8071512600kf_core_i5_12600kf_3_7_ghz.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$169.97",
+        "final_price": "$169.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i5-12th-gen-core-i5-12600kf-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118349?item=N82E16819118349"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$356.42",
+        "final_price": "$356.42",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F37541-intel-core-i5-12600kf-3-7-ghz-10-core-lga-1700-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7500X3D 4 GHz 6-Core Processor",
+    "url": "/product/jbHp99/amd-ryzen-5-7500x3d-4-ghz-6-core-processor-100-100001904wof",
+    "product_id": "jbHp99",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001904WOF",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4 GHz",
+      "Performance Core Boost Clock": "4.5 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$299.99",
+        "final_price": "$299.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0FT8X951Z?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$3463.53",
+        "final_price": "$3463.53",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F76595-amd-ryzen-5-7500x3d-processor-4-ghz-96-mb-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 9950X 4.3 GHz 16-Core Processor",
+    "url": "/product/T6GhP6/amd-ryzen-9-9950x-43-ghz-16-core-processor-100-100001277wof",
+    "product_id": "T6GhP6",
+    "category": "cpu",
+    "rating": "User Ratings(24 Ratings, 4.9 Average)5 Star88%4 Star12%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001277WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "4.3 GHz",
+      "Performance Core Boost Clock": "5.7 GHz",
+      "L2 Cache": "16 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "170 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$519.99",
+        "final_price": "$519.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NNRBGP?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$549.00",
+        "final_price": "$549.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-9000-series-ryzen-9-9950x-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113841?item=N82E16819113841"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$619.99",
+        "final_price": "$619.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834127-REG/amd_100_100001277wof_ryzen_9_9950x.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Best Buy",
+        "base_price": "$649.00",
+        "final_price": "$649.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://api.bestbuy.com/click/-/6589134/pdp?IPID=79301"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$752.16",
+        "final_price": "$752.16",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69679-amd-ryzen-9-9950x-processor-4-3-ghz-80-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 5950X 3.4 GHz 16-Core Processor",
+    "url": "/product/Qk2bt6/amd-ryzen-9-5950x-34-ghz-16-core-processor-100-100000059wof",
+    "product_id": "Qk2bt6",
+    "category": "cpu",
+    "rating": "User Ratings(115 Ratings, 5.0 Average)5 Star96%4 Star4%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000059WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$349.00",
+        "final_price": "$349.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0815Y8J9N?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-14400F 2.5 GHz 10-Core Processor",
+    "url": "/product/QkP8TW/intel-core-i5-14400f-25-ghz-10-core-processor-bx8071514400f",
+    "product_id": "QkP8TW",
+    "category": "cpu",
+    "rating": "User Ratings(2 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "10",
+      "Thread Count": "16",
+      "Performance Core Clock": "2.5 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "Efficiency Core Clock": "1.8 GHz",
+      "Efficiency Core Boost Clock": "3.5 GHz",
+      "L2 Cache": "9.5 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$199.99",
+        "final_price": "$199.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1802186-REG/intel_bx8071514400f_ic_i5_14400f_desktop_processor10.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$219.99",
+        "final_price": "$219.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.newegg.com/intel-core-i5-14th-gen-core-i5-14400f-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118489?item=N82E16819118489"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5600G 3.9 GHz 6-Core Processor",
+    "url": "/product/sYmmP6/amd-ryzen-5-5600g-39-ghz-6-core-processor-100-100000252box",
+    "product_id": "sYmmP6",
+    "category": "cpu",
+    "rating": "User Ratings(148 Ratings, 4.8 Average)5 Star80%4 Star18%3 Star1%2 Star1%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000252BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.9 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 7",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$187.99",
+        "final_price": "$187.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B092L9GF5N?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$219.60",
+        "final_price": "$219.60",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F36249-amd-ryzen-5-5600g-wraith-stealth-cooler-zen-3-3-9ghz-16mb-l3-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-12700KF 3.6 GHz 12-Core Processor",
+    "url": "/product/YDM48d/intel-core-i7-12700kf-36-ghz-8-core-processor-bx8071512700kf",
+    "product_id": "YDM48d",
+    "category": "cpu",
+    "rating": "User Ratings(68 Ratings, 4.9 Average)5 Star87%4 Star13%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512700KF",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "12",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "Efficiency Core Clock": "2.7 GHz",
+      "Efficiency Core Boost Clock": "3.8 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "25 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$268.97",
+        "final_price": "$268.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09FXKHN7M?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$268.97",
+        "final_price": "$268.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i7-12th-gen-core-i7-12700kf-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118345?item=N82E16819118345"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$268.99",
+        "final_price": "$268.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1667037-REG/intel_bx8071512700kf_core_i7_12700kf_3_6_ghz.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$391.81",
+        "final_price": "$391.81",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F37242-intel-core-i7-12700kf-12th-gen-alder-lake-12-core-3-6ghz-lga-1700-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-12600K 3.7 GHz 10-Core Processor",
+    "url": "/product/BB4Ycf/intel-core-i5-12600k-37-ghz-6-core-processor-bx8071512600k",
+    "product_id": "BB4Ycf",
+    "category": "cpu",
+    "rating": "User Ratings(160 Ratings, 4.9 Average)5 Star94%4 Star6%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512600K",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "10",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "Efficiency Core Clock": "2.8 GHz",
+      "Efficiency Core Boost Clock": "3.6 GHz",
+      "L2 Cache": "9.5 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$184.99",
+        "final_price": "$184.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09FX4D72T?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$185.44",
+        "final_price": "$185.44",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1663645-REG/intel_bx8071512600k_core_i5_12600k_8_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$185.44",
+        "final_price": "$185.44",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i5-12th-gen-core-i5-12600k-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118347?item=N82E16819118347"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 7 270K Plus 3.7 GHz 24-Core Processor",
+    "url": "/product/WMNscf/intel-core-ultra-7-270k-plus-37-ghz-24-core-processor-bx80768270k",
+    "product_id": "WMNscf",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768270K",
+      "Series": "Intel Core Ultra 7",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "24",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "Efficiency Core Clock": "3.2 GHz",
+      "Efficiency Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "40 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$329.99",
+        "final_price": "$329.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1952531-REG/intel_bx80768270k_core_ultra_7_270k.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$349.99",
+        "final_price": "$349.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-7-270k-plus-core-ultra-7-series-2-arrow-lake-refresh-lga-1851-desktop-cpu-processor/p/N82E16819118628?item=N82E16819118628"
+      },
+      {
+        "vendor": "Amazon",
+        "base_price": "$357.12",
+        "final_price": "$357.12",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0GMLJCBBM?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5700G 3.8 GHz 8-Core Processor",
+    "url": "/product/ycGbt6/amd-ryzen-7-5700g-38-ghz-8-core-processor-100-100000263box",
+    "product_id": "ycGbt6",
+    "category": "cpu",
+    "rating": "User Ratings(55 Ratings, 4.8 Average)5 Star82%4 Star16%3 Star2%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000263BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 8",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$198.01",
+        "final_price": "$198.01",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B091J3NYVF?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$245.96",
+        "final_price": "$245.96",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F36250-amd-wraith-stealth-cooler-ryzen-7-5700g-3-8ghz-16mb-l3-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 8500G 4.1 GHz 6-Core Processor",
+    "url": "/product/y3XV3C/amd-ryzen-5-8500g-41-ghz-6-core-processor-100-100000931box",
+    "product_id": "y3XV3C",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 4.7 Average)5 Star67%4 Star33%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000931BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Phoenix 2",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4.1 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "Efficiency Core Clock": "3.3 GHz",
+      "Efficiency Core Boost Clock": "3.7 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon 740M",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$138.00",
+        "final_price": "$138.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CQ4JV8D5?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$179.00",
+        "final_price": "$179.00",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1804825-REG/amd_100_100000931box_ryzen_5_8500g_wraith.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$193.37",
+        "final_price": "$193.37",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F59168-amd-ryzen-5-8500g-3-5-ghz-6-core-socket-am5-16mb-l3-cache-desktop-cpu-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7600X3D 4.1 GHz 6-Core Processor",
+    "url": "/product/RVhv6h/amd-ryzen-5-7600x3d-41-ghz-6-core-processor-100-100001721wof",
+    "product_id": "RVhv6h",
+    "category": "cpu",
+    "rating": "User Ratings(43 Ratings, 5.0 Average)5 Star95%4 Star5%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001721WOF",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4.1 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 7 265KF 3.9 GHz 20-Core Processor",
+    "url": "/product/8myH99/intel-core-ultra-7-265kf-39-ghz-20-core-processor-bx80768265kf",
+    "product_id": "8myH99",
+    "category": "cpu",
+    "rating": "User Ratings(9 Ratings, 4.4 Average)5 Star56%4 Star33%3 Star11%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768265KF",
+      "Series": "Intel Core Ultra 7",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "20",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.9 GHz",
+      "Performance Core Boost Clock": "5.5 GHz",
+      "Efficiency Core Clock": "3.3 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "36 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$239.99",
+        "final_price": "$239.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DFK2WHF8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$278.99",
+        "final_price": "$278.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1852497-REG/intel_bx80768265kf_core_ultra_7_265kf.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$278.99",
+        "final_price": "$278.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-7-265kf-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118507?item=N82E16819118507"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$352.59",
+        "final_price": "$352.59",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F72742-intel-core-ultra-7-265kf-processor-30-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 3700X 3.6 GHz 8-Core Processor",
+    "url": "/product/QKJtt6/amd-ryzen-7-3700x-36-ghz-8-core-processor-100-100000071box",
+    "product_id": "QKJtt6",
+    "category": "cpu",
+    "rating": "User Ratings(637 Ratings, 4.9 Average)5 Star93%4 Star7%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 7 3700X100-100000071BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Matisse",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$299.00",
+        "final_price": "$299.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B07SXMZLPK?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 3 3200G 3.6 GHz Quad-Core Processor",
+    "url": "/product/J8drxr/amd-ryzen-3-3200g-36-ghz-quad-core-processor-yd3200c5fhbox",
+    "product_id": "J8drxr",
+    "category": "cpu",
+    "rating": "User Ratings(63 Ratings, 4.8 Average)5 Star81%4 Star17%3 Star2%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 3 3200GYD3200C5FHBOX",
+      "Series": "AMD Ryzen 3",
+      "Microarchitecture": "Zen+",
+      "Core Family": "Picasso",
+      "Socket": "AM4",
+      "Core Count": "4",
+      "Thread Count": "4",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "4 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 8",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "12 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$79.98",
+        "final_price": "$79.98",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B07STGHZK8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5700X3D 3 GHz 8-Core Processor",
+    "url": "/product/3ZKscf/amd-ryzen-7-5700x3d-3-ghz-8-core-processor-100-100001503wof",
+    "product_id": "3ZKscf",
+    "category": "cpu",
+    "rating": "User Ratings(40 Ratings, 5.0 Average)5 Star95%4 Star5%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001503WOF",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer-X",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3 GHz",
+      "Performance Core Boost Clock": "4.1 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-14600KF 3.5 GHz 14-Core Processor",
+    "url": "/product/zyyH99/intel-core-i5-14600kf-35-ghz-14-core-processor-bx8071514600kf",
+    "product_id": "zyyH99",
+    "category": "cpu",
+    "rating": "User Ratings(14 Ratings, 4.8 Average)5 Star86%4 Star7%3 Star7%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514600KF",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "14",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.5 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "Efficiency Core Clock": "2.6 GHz",
+      "Efficiency Core Boost Clock": "4 GHz",
+      "L2 Cache": "20 MB",
+      "L3 Cache": "24 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$239.99",
+        "final_price": "$239.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781466-REG/intel_bx8071514600kf_core_i5_14600kf_14_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$239.99",
+        "final_price": "$239.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.newegg.com/intel-core-i5-14th-gen-core-i5-14600kf-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118472?item=N82E16819118472"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 9900X3D 4.4 GHz 12-Core Processor",
+    "url": "/product/d7TFf7/amd-ryzen-9-9900x3d-44-ghz-12-core-processor-100-1000001368wof",
+    "product_id": "d7TFf7",
+    "category": "cpu",
+    "rating": "User Ratings(4 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-1000001368WOFAMD-Ryzen-9-9900X3D100-100001368WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "4.4 GHz",
+      "Performance Core Boost Clock": "5.5 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "128 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$529.99",
+        "final_price": "$529.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DWGWN8GY?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$569.00",
+        "final_price": "$569.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1878569-REG/amd_ryzen_9_9900x3d_4_4.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$599.00",
+        "final_price": "$599.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-9000-series-ryzen-9-9900x3d-granite-ridge-socket-am5-desktop-cpu-processor/p/N82E16819113886?item=N82E16819113886"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$770.54",
+        "final_price": "$770.54",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F73840-amd-ryzen-9-9900x3d-processor-4-4-ghz-140-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-14600K 3.5 GHz 14-Core Processor",
+    "url": "/product/jXFmP6/intel-core-i5-14600k-35-ghz-14-core-processor-bx8071514600k",
+    "product_id": "jXFmP6",
+    "category": "cpu",
+    "rating": "User Ratings(28 Ratings, 4.8 Average)5 Star82%4 Star18%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514600K",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "14",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.5 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "Efficiency Core Clock": "2.6 GHz",
+      "Efficiency Core Boost Clock": "4 GHz",
+      "L2 Cache": "20 MB",
+      "L3 Cache": "24 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$239.99",
+        "final_price": "$239.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781465-REG/intel_bx8071514600k_core_i5_14600k_14_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Amazon",
+        "base_price": "$299.99",
+        "final_price": "$299.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CGJ9STNF?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i3-12100F 3.3 GHz Quad-Core Processor",
+    "url": "/product/grhFf7/intel-core-i3-12100f-33-ghz-quad-core-processor-bx8071512100f",
+    "product_id": "grhFf7",
+    "category": "cpu",
+    "rating": "User Ratings(57 Ratings, 4.9 Average)5 Star89%4 Star11%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512100F",
+      "Series": "Intel Core i3",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "3.3 GHz",
+      "Performance Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "5 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "58 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$94.27",
+        "final_price": "$94.27",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09NPJX7PV?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$94.99",
+        "final_price": "$94.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1675540-REG/intel_bx8071512100f_core_i3_12100f_desktop_processor.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$94.99",
+        "final_price": "$94.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.newegg.com/intel-core-i3-12th-gen-core-i3-12100f-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118357?item=N82E16819118357"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$125.11",
+        "final_price": "$125.11",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F40790-intel-core-i3-12100f-alder-lake-cpu-lga-1700-3-3-ghz-quad-core-58w-12mb-cache-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 5900X 3.7 GHz 12-Core Processor",
+    "url": "/product/KwLwrH/amd-ryzen-9-5900x-37-ghz-12-core-processor-100-100000061wof",
+    "product_id": "KwLwrH",
+    "category": "cpu",
+    "rating": "User Ratings(247 Ratings, 4.9 Average)5 Star93%4 Star7%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000061WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.8 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 245K 4.2 GHz 14-Core Processor",
+    "url": "/product/xNXV3C/intel-core-ultra-5-245k-42-ghz-14-core-processor-bx80768245k",
+    "product_id": "xNXV3C",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768245K",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "14",
+      "Thread Count": "14",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.2 GHz",
+      "Efficiency Core Clock": "3.6 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "26 MB",
+      "L3 Cache": "24 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$201.56",
+        "final_price": "$201.56",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DFK2P311?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$219.99",
+        "final_price": "$219.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1852494-REG/intel_bx80768245k_core_ultra_5_245k.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$219.99",
+        "final_price": "$219.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-245k-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118508?item=N82E16819118508"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$274.39",
+        "final_price": "$274.39",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F72741-intel-core-ultra-5-245k-processor-24-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-12700K 3.6 GHz 12-Core Processor",
+    "url": "/product/ZbddnQ/intel-core-i7-12700k-36-ghz-8-core-processor-bx8071512700k",
+    "product_id": "ZbddnQ",
+    "category": "cpu",
+    "rating": "User Ratings(153 Ratings, 4.9 Average)5 Star93%4 Star7%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "12",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "Efficiency Core Clock": "2.7 GHz",
+      "Efficiency Core Boost Clock": "3.8 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "25 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$284.76",
+        "final_price": "$284.76",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09FXNVDBJ?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$285.99",
+        "final_price": "$285.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1663646-REG/intel_bx8071512700k_core_i7_12700k_8_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$289.68",
+        "final_price": "$289.68",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i7-12th-gen-core-i7-12700k-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118343?item=N82E16819118343"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$413.65",
+        "final_price": "$413.65",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F37241-intel-core-i7-12700k-12th-gen-alder-lake-12-core-3-6ghz-lga1700-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 8400F 4.2 GHz 6-Core Processor",
+    "url": "/product/DpcgXL/amd-ryzen-5-8400f-42-ghz-6-core-processor-100-100001591box",
+    "product_id": "DpcgXL",
+    "category": "cpu",
+    "rating": "User Ratings(6 Ratings, 4.3 Average)5 Star50%4 Star33%3 Star17%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001591BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Phoenix 1",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$149.97",
+        "final_price": "$149.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D2JD6P86?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$149.99",
+        "final_price": "$149.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/5501146968"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$179.99",
+        "final_price": "$179.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1825663-REG/amd_100_100001591box_amd_ryzen_5_8400f.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$186.49",
+        "final_price": "$186.49",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F65637-amd-ryzen-5-8400f-processor-4-2-ghz-16-mb-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 225F 3.3 GHz 10-Core Processor",
+    "url": "/product/pkdMnQ/intel-core-ultra-5-225f-33-ghz-10-core-processor-bx80768225f",
+    "product_id": "pkdMnQ",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768225F",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "10",
+      "Thread Count": "10",
+      "Performance Core Clock": "3.3 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "Efficiency Core Clock": "2.7 GHz",
+      "Efficiency Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "22 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$156.31",
+        "final_price": "$156.31",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DT7CW7VR?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$157.96",
+        "final_price": "$157.96",
+        "shipping": "+FREE s/h",
+        "availability": "",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1860688-REG/intel_bx80768225f_core_ultra_5_225f.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$164.99",
+        "final_price": "$164.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-225f-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118578?item=N82E16819118578"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$226.66",
+        "final_price": "$226.66",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F73883-intel-core-ultra-5-225f-processor-20-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 5700 3.7 GHz 8-Core Processor",
+    "url": "/product/9NFmP6/amd-ryzen-7-5700-37-ghz-8-core-processor-100-000000743box",
+    "product_id": "9NFmP6",
+    "category": "cpu",
+    "rating": "User Ratings(5 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-000000743BOX100-100000743BOXRyzen 7 5700",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$178.00",
+        "final_price": "$178.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CQ4HPJYV?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 7800X3D 4.2 GHz 8-Core OEM/Tray Processor",
+    "url": "/product/CzZWGX/amd-ryzen-7-7800x3d-42-ghz-8-core-oemtray-processor-100-000000910",
+    "product_id": "CzZWGX",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-000000910",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "96 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "OEM/Tray",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5600GT 3.6 GHz 6-Core Processor",
+    "url": "/product/7XGhP6/amd-ryzen-5-5600gt-36-ghz-6-core-processor-100-100001488box",
+    "product_id": "7XGhP6",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 4.7 Average)5 Star67%4 Star33%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001488BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 7",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$159.00",
+        "final_price": "$159.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CQ4DTJYX?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$159.00",
+        "final_price": "$159.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1805355-REG/amd_100_100001488box_amd_ryzen_5_5600gt.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$193.33",
+        "final_price": "$193.33",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F59162-amd-ryzen-5-5600gt-3-6-ghz-6-core-socket-am4-16mb-l3-cache-desktop-cpu-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-12900K 3.2 GHz 16-Core Processor",
+    "url": "/product/gGH7YJ/intel-core-i9-12900k-32-ghz-8-core-processor-bx8071512900k",
+    "product_id": "gGH7YJ",
+    "category": "cpu",
+    "rating": "User Ratings(75 Ratings, 4.9 Average)5 Star88%4 Star9%3 Star3%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071512900K",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Alder Lake",
+      "Core Family": "Alder Lake",
+      "Socket": "LGA1700",
+      "Core Count": "16",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.2 GHz",
+      "Performance Core Boost Clock": "5.2 GHz",
+      "Efficiency Core Clock": "2.4 GHz",
+      "Efficiency Core Boost Clock": "3.9 GHz",
+      "L2 Cache": "14 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$315.00",
+        "final_price": "$315.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09FXDLX95?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$352.70",
+        "final_price": "$352.70",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/896914815"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$389.99",
+        "final_price": "$389.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1663644-REG/intel_bx8071512900k_core_i9_12900k_8_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$389.99",
+        "final_price": "$389.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i9-12th-gen-core-i9-12900k-alder-lake-lga-1700-desktop-cpu-processor/p/N82E16819118339?item=N82E16819118339"
+      },
+      {
+        "vendor": "GameStop",
+        "base_price": "$509.98",
+        "final_price": "$509.98",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.gamestop.com/pc-gaming/pc-components/cpu/products/intel-core-i9-12900k-cpu-16-8p8e-cores-up-to-5.2-ghz-unlocked-lga1700-intel-600-series-125w/332979.html"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$628.23",
+        "final_price": "$628.23",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F37545-intel-core-i9-12900kf-3-2-ghz-16-core-lga1700-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5600XT 3.7 GHz 6-Core Processor",
+    "url": "/product/GY6NnQ/amd-ryzen-5-5600xt-37-ghz-6-core-processor-100-100001585box",
+    "product_id": "GY6NnQ",
+    "category": "cpu",
+    "rating": "User Ratings(4 Ratings, 4.8 Average)5 Star75%4 Star25%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001585BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$179.00",
+        "final_price": "$179.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DJLWFRCH?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$179.99",
+        "final_price": "$179.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1860451-REG/amd_100_100001585box_ryzen_5_5600xt_6_core.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 7700 3.6 GHz 8-Core Processor",
+    "url": "/product/dXmmP6/amd-ryzen-7-7700-36-ghz-8-core-processor-100-100000592box",
+    "product_id": "dXmmP6",
+    "category": "cpu",
+    "rating": "User Ratings(63 Ratings, 4.9 Average)5 Star92%4 Star8%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000592BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$329.99",
+        "final_price": "$329.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1741654-REG/amd_100_100000592box_ryzen_7_7700_eight_core.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$380.43",
+        "final_price": "$380.43",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F42460-amd-ryzen-7-7700-3-8ghz-5-3ghz-turbo-8-core-am5-desktop-processor.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-14700KF 3.4 GHz 20-Core Processor",
+    "url": "/product/TWP8TW/intel-core-i7-14700kf-34-ghz-20-core-processor-bx8071514700kf",
+    "product_id": "TWP8TW",
+    "category": "cpu",
+    "rating": "User Ratings(17 Ratings, 4.6 Average)5 Star71%4 Star23%3 Star6%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514700KF",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "20",
+      "Thread Count": "28",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "Efficiency Core Clock": "2.5 GHz",
+      "Efficiency Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "28 MB",
+      "L3 Cache": "33 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$349.97",
+        "final_price": "$349.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CGJC178L?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$349.99",
+        "final_price": "$349.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781468-REG/intel_bx8071514700kf_core_i7_14700k_20_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$349.99",
+        "final_price": "$349.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i7-14th-gen-core-i7-14700kf-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118468?item=N82E16819118468"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 245KF 4.2 GHz 14-Core Processor",
+    "url": "/product/k7cgXL/intel-core-ultra-5-245kf-42-ghz-14-core-processor-bx80768245kf",
+    "product_id": "k7cgXL",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768245KF",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "14",
+      "Thread Count": "14",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.2 GHz",
+      "Efficiency Core Clock": "3.6 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "26 MB",
+      "L3 Cache": "24 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$169.99",
+        "final_price": "$169.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DFK8HHK4?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$189.00",
+        "final_price": "$189.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1852495-REG/intel_bx80768245kf_core_ultra_5_245kf.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$189.00",
+        "final_price": "$189.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-245kf-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118509?item=N82E16819118509"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$277.89",
+        "final_price": "$277.89",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F72386-intel-core-ultra-5-245kf-processor-24-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 5900XT 3.3 GHz 16-Core Processor",
+    "url": "/product/nYvD4D/amd-ryzen-9-5900xt-33-ghz-16-core-processor-100-100001581wof",
+    "product_id": "nYvD4D",
+    "category": "cpu",
+    "rating": "User Ratings(2 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001581WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Vermeer",
+      "Socket": "AM4",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "3.3 GHz",
+      "Performance Core Boost Clock": "4.8 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$311.00",
+        "final_price": "$311.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D6NMCZG1?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$311.00",
+        "final_price": "$311.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-9-5000-series-ryzen-9-5900xt-vermeer-socket-am4-desktop-cpu-processor/p/N82E16819113845?item=N82E16819113845"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$349.00",
+        "final_price": "$349.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1834131-REG/amd_100_100001581wof_ryzen_9_5900xt_3_3.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$456.50",
+        "final_price": "$456.50",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F69684-amd-ryzen-9-5900xt-processor-3-3-ghz-72-mb-l2-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-14700F 2.1 GHz 20-Core Processor",
+    "url": "/product/9jCZxr/intel-core-i7-14700f-21-ghz-20-core-processor-bx8071514700f",
+    "product_id": "9jCZxr",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514700F",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "20",
+      "Thread Count": "28",
+      "Performance Core Clock": "2.1 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "Efficiency Core Clock": "1.5 GHz",
+      "Efficiency Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "28 MB",
+      "L3 Cache": "33 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$329.99",
+        "final_price": "$329.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1802189-REG/intel_bx8071514700f_ic_i7_14700f_desktop_processor20.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$329.99",
+        "final_price": "$329.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i7-14th-gen-core-i7-14700f-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118487?item=N82E16819118487"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$439.28",
+        "final_price": "$439.28",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F58022-intel-core-i7-14700f-processor-33-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 4500 3.6 GHz 6-Core Processor",
+    "url": "/product/m8BG3C/amd-ryzen-5-4500-36-ghz-6-core-processor-100-100000644box",
+    "product_id": "m8BG3C",
+    "category": "cpu",
+    "rating": "User Ratings(24 Ratings, 4.8 Average)5 Star75%4 Star25%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000644BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Renoir-X",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.1 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "8 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Newegg",
+        "base_price": "$79.97",
+        "final_price": "$79.97",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.newegg.com/amd-ryzen-5-4000-series-ryzen-5-4500-renoir-socket-am4-desktop-cpu-processor/p/N82E16819113738?item=N82E16819113738"
+      },
+      {
+        "vendor": "Amazon",
+        "base_price": "$94.99",
+        "final_price": "$94.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09VCJN7HZ?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$113.21",
+        "final_price": "$113.21",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F40944-amd-ryzen-5-4500-3-6ghz-8mb-am4-desktop-processor-boxed.html"
+      },
+      {
+        "vendor": "Walmart",
+        "base_price": "$118.23",
+        "final_price": "$118.23",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.walmart.com/ip/726879128"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$129.00",
+        "final_price": "$129.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1695220-REG/amd_100_100000644box_ryzen_5_4500_3_5.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 8700G 4.2 GHz 8-Core Processor",
+    "url": "/product/K4vD4D/amd-ryzen-7-8700g-42-ghz-8-core-processor-100-100001236box",
+    "product_id": "K4vD4D",
+    "category": "cpu",
+    "rating": "User Ratings(4 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001236BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Phoenix 1",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.1 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon 780M",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$267.99",
+        "final_price": "$267.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CQ4JBKW3?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 7950X3D 4.2 GHz 16-Core Processor",
+    "url": "/product/X6XV3C/amd-ryzen-9-7950x3d-42-ghz-16-core-processor-100-100000908wof",
+    "product_id": "X6XV3C",
+    "category": "cpu",
+    "rating": "User Ratings(75 Ratings, 4.9 Average)5 Star92%4 Star7%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000908WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.7 GHz",
+      "L2 Cache": "16 MB",
+      "L3 Cache": "128 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$619.99",
+        "final_price": "$619.99",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.amazon.com/dp/B0BTRH9MNS?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 8700F 4.1 GHz 8-Core Processor",
+    "url": "/product/CsGhP6/amd-ryzen-7-8700f-41-ghz-8-core-processor-100-100001590box",
+    "product_id": "CsGhP6",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001590BOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Phoenix 1",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "4.1 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$269.99",
+        "final_price": "$269.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0D2JCMP34?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$269.99",
+        "final_price": "$269.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1825662-REG/amd_100_100001590box_amd_ryzen_7_8700f.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$345.87",
+        "final_price": "$345.87",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F65641-amd-ryzen-7-8700f-processor-4-1-ghz-16-mb-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-14900KF 3.2 GHz 24-Core Processor",
+    "url": "/product/YJRwrH/intel-core-i9-14900kf-32-ghz-24-core-processor-bx8071514900kf",
+    "product_id": "YJRwrH",
+    "category": "cpu",
+    "rating": "User Ratings(14 Ratings, 4.7 Average)5 Star79%4 Star14%3 Star7%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514900KF",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "24",
+      "Thread Count": "32",
+      "Performance Core Clock": "3.2 GHz",
+      "Performance Core Boost Clock": "6 GHz",
+      "Efficiency Core Clock": "2.4 GHz",
+      "Efficiency Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "32 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$439.79",
+        "final_price": "$439.79",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CGJDBCTK?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$439.79",
+        "final_price": "$439.79",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1781470-REG/intel_bx8071514900kf_core_i9_14900kf_24_core_lga.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$467.97",
+        "final_price": "$467.97",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i9-14th-gen-core-i9-14900kf-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118464?item=N82E16819118464"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 250K Plus 4.2 GHz 18-Core Processor",
+    "url": "/product/6vxTwP/intel-core-ultra-5-250k-plus-42-ghz-18-core-processor-bx80768250k",
+    "product_id": "6vxTwP",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768250K",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "18",
+      "Thread Count": "18",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "Efficiency Core Clock": "3.3 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "30 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$219.99",
+        "final_price": "$219.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1952529-REG/intel_bx80768250k_core_ultra_5_250k.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$219.99",
+        "final_price": "$219.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-250k-plus-core-ultra-5-series-2-arrow-lake-refresh-lga-1851-desktop-cpu-processor/p/N82E16819118629?item=N82E16819118629"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-10400F 2.9 GHz 6-Core Processor",
+    "url": "/product/vrhmP6/intel-core-i5-10400f-29-ghz-6-core-processor-bx8070110400f",
+    "product_id": "vrhmP6",
+    "category": "cpu",
+    "rating": "User Ratings(62 Ratings, 4.7 Average)5 Star74%4 Star26%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8070110400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Comet Lake",
+      "Core Family": "Comet Lake",
+      "Socket": "LGA1200",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "2.9 GHz",
+      "Performance Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "1.5 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 7500F 3.7 GHz 6-Core Processor",
+    "url": "/product/zGn9TW/amd-ryzen-5-7500f-37-ghz-6-core-processor-100-100000597box",
+    "product_id": "zGn9TW",
+    "category": "cpu",
+    "rating": "User Ratings(41 Ratings, 4.9 Average)5 Star90%4 Star10%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000597BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-13400F 2.5 GHz 10-Core Processor",
+    "url": "/product/VNkWGX/intel-core-i5-13400f-25-ghz-10-core-processor-bx8071513400f",
+    "product_id": "VNkWGX",
+    "category": "cpu",
+    "rating": "User Ratings(22 Ratings, 4.8 Average)5 Star77%4 Star23%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071513400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Raptor Lake",
+      "Core Family": "Raptor Lake",
+      "Socket": "LGA1700",
+      "Core Count": "10",
+      "Thread Count": "16",
+      "Performance Core Clock": "2.5 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "Efficiency Core Clock": "1.8 GHz",
+      "Efficiency Core Boost Clock": "3.3 GHz",
+      "L2 Cache": "9.5 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$234.29",
+        "final_price": "$234.29",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BQ6BRL4T?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-9700K 3.6 GHz 8-Core Processor",
+    "url": "/product/WtyV3C/intel-core-i7-9700k-36ghz-8-core-processor-bx80684i79700k",
+    "product_id": "WtyV3C",
+    "category": "cpu",
+    "rating": "User Ratings(226 Ratings, 4.8 Average)5 Star85%4 Star14%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80684I79700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Coffee Lake Refresh",
+      "Core Family": "Coffee Lake Refresh",
+      "Socket": "LGA1151",
+      "Core Count": "8",
+      "Thread Count": "8",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "95 W",
+      "Integrated Graphics": "Intel UHD Graphics 630",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$273.87",
+        "final_price": "$273.87",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B07HHN6KBZ?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 2600 3.4 GHz 6-Core Processor",
+    "url": "/product/jLF48d/amd-ryzen-5-2600-34ghz-6-core-processor-yd2600bbafbox",
+    "product_id": "jLF48d",
+    "category": "cpu",
+    "rating": "User Ratings(502 Ratings, 4.9 Average)5 Star88%4 Star11%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "YD2600BBAFBOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen+",
+      "Core Family": "Pinnacle Ridge",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "3.9 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "15.99 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "12 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-14900KS 3.2 GHz 24-Core Processor",
+    "url": "/product/3ZmNnQ/intel-core-i9-14900ks-32-ghz-24-core-processor-bx8071514900ks",
+    "product_id": "3ZmNnQ",
+    "category": "cpu",
+    "rating": "User Ratings(2 Ratings, 3.0 Average)5 Star0%4 Star0%3 Star100%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514900KS",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "24",
+      "Thread Count": "32",
+      "Performance Core Clock": "3.2 GHz",
+      "Performance Core Boost Clock": "6.2 GHz",
+      "Efficiency Core Clock": "2.4 GHz",
+      "Efficiency Core Boost Clock": "4.5 GHz",
+      "L2 Cache": "32 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "150 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$689.99",
+        "final_price": "$689.99",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1814098-REG/intel_bx8071514900ks_core_i9_14900ks_3_2_ghz.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$689.99",
+        "final_price": "$689.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i9-14th-gen-core-i9-14900ks-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118496?item=N82E16819118496"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$913.21",
+        "final_price": "$913.21",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F63919-intel-core-i9-14900ks-processor-36-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i3-14100F 3.5 GHz Quad-Core Processor",
+    "url": "/product/R7qrxr/intel-core-i3-14100f-35-ghz-quad-core-processor-bx8071514100f",
+    "product_id": "R7qrxr",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071514100F",
+      "Series": "Intel Core i3",
+      "Microarchitecture": "Raptor Lake Refresh",
+      "Core Family": "Raptor Lake Refresh",
+      "Socket": "LGA1700",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "3.5 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "5 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "58 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Newegg",
+        "base_price": "$99.99",
+        "final_price": "$99.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-i3-14th-gen-core-i3-14100f-raptor-lake-lga-1700-desktop-cpu-processor/p/N82E16819118492?item=N82E16819118492"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$157.80",
+        "final_price": "$157.80",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F59409-intel-core-i3-14100f-processor-12-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core 2 Duo E8400 3 GHz Dual-Core OEM/Tray Processor",
+    "url": "/product/Kwbp99/intel-cpu-eu80570pj0806m",
+    "product_id": "Kwbp99",
+    "category": "cpu",
+    "rating": "User Ratings(4 Ratings, 4.5 Average)5 Star50%4 Star50%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "EU80570PJ0806M",
+      "Series": "Intel Core 2 Duo",
+      "Microarchitecture": "Wolfdale",
+      "Core Family": "Wolfdale",
+      "Socket": "LGA775",
+      "Core Count": "2",
+      "Thread Count": "2",
+      "Performance Core Clock": "3 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "0 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "OEM/Tray",
+      "Lithography": "45 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$23.03",
+        "final_price": "$23.03",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0019NKGR4?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 8600G 4.3 GHz 6-Core Processor",
+    "url": "/product/QqyH99/amd-ryzen-5-8600g-43-ghz-6-core-processor-100-100001237box",
+    "product_id": "QqyH99",
+    "category": "cpu",
+    "rating": "User Ratings(16 Ratings, 4.6 Average)5 Star63%4 Star37%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001237BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Phoenix 1",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "4.3 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon 760M",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$177.03",
+        "final_price": "$177.03",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0CQ4GYTTX?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$208.04",
+        "final_price": "$208.04",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F59187-amd-ryzen-5-8600g-4-3-ghz-6-core-socket-am5-16mb-l3-cache-desktop-cpu-processor.html"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$229.00",
+        "final_price": "$229.00",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1804827-REG/amd_100_100001237box_ryzen_5_8600g_wraith.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-8700K 3.7 GHz 6-Core Processor",
+    "url": "/product/sxDzK8/intel-core-i7-8700k-37ghz-6-core-processor-bx80684i78700k",
+    "product_id": "sxDzK8",
+    "category": "cpu",
+    "rating": "User Ratings(306 Ratings, 4.9 Average)5 Star90%4 Star10%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80684I78700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Coffee Lake",
+      "Core Family": "Coffee Lake",
+      "Socket": "LGA1151",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.7 GHz",
+      "L2 Cache": "1.5 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "95 W",
+      "Integrated Graphics": "Intel UHD Graphics 630",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$196.00",
+        "final_price": "$196.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B07598VZR8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 3 4100 3.8 GHz Quad-Core Processor",
+    "url": "/product/drBG3C/amd-ryzen-3-4100-38-ghz-quad-core-processor-100-100000510box",
+    "product_id": "drBG3C",
+    "category": "cpu",
+    "rating": "User Ratings(7 Ratings, 3.7 Average)5 Star14%4 Star43%3 Star43%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000510BOX",
+      "Series": "AMD Ryzen 3",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Renoir-X",
+      "Socket": "AM4",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "4 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$84.00",
+        "final_price": "$84.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B09VCRQVWM?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$84.00",
+        "final_price": "$84.00",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F41755-amd-ryzen-3-4100-3-8ghz-4-core-l3-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 250KF Plus 4.2 GHz 18-Core Processor",
+    "url": "/product/b4WmP6/intel-core-ultra-5-250kf-plus-42-ghz-18-core-processor-bx80768250kf",
+    "product_id": "b4WmP6",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768250KF",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "18",
+      "Thread Count": "18",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "Efficiency Core Clock": "3.3 GHz",
+      "Efficiency Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "30 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Newegg",
+        "base_price": "$199.99",
+        "final_price": "$199.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-250kf-plus-core-ultra-5-series-2-arrow-lake-refresh-lga-1851-desktop-cpu-processor/p/N82E16819118630?item=N82E16819118630"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$209.99",
+        "final_price": "$209.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1952530-REG/intel_bx80768250kf_core_ultra_5_250kf.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 7900X3D 4.4 GHz 12-Core Processor",
+    "url": "/product/XccgXL/amd-ryzen-9-7900x3d-44-ghz-12-core-processor-100-100000909wof",
+    "product_id": "XccgXL",
+    "category": "cpu",
+    "rating": "User Ratings(23 Ratings, 4.9 Average)5 Star91%4 Star9%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000909WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "4.4 GHz",
+      "Performance Core Boost Clock": "5.6 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "128 MB",
+      "TDP": "120 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$799.99",
+        "final_price": "$799.99",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.amazon.com/dp/B0BTRRNK7T?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-9900K 3.6 GHz 8-Core Processor",
+    "url": "/product/jHZFf7/intel-core-i9-9900k-36ghz-8-core-processor-bx80684i99900k",
+    "product_id": "jHZFf7",
+    "category": "cpu",
+    "rating": "User Ratings(211 Ratings, 4.9 Average)5 Star87%4 Star13%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80684I99900K",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Coffee Lake Refresh",
+      "Core Family": "Coffee Lake Refresh",
+      "Socket": "LGA1151",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "5 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "95 W",
+      "Integrated Graphics": "Intel UHD Graphics 630",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$447.00",
+        "final_price": "$447.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B005404P9I?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 5500GT 3.6 GHz 6-Core Processor",
+    "url": "/product/VcvD4D/amd-ryzen-5-5500gt-36-ghz-6-core-processor-100-100001489box",
+    "product_id": "VcvD4D",
+    "category": "cpu",
+    "rating": "User Ratings(6 Ratings, 4.8 Average)5 Star83%4 Star17%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100001489BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 3",
+      "Core Family": "Cezanne",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 7",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$129.99",
+        "final_price": "$129.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1805356-REG/amd_100_100001489box_amd_ryzen_5_5500gt.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-13700K 3.4 GHz 16-Core Processor",
+    "url": "/product/Mm6p99/intel-core-i7-13700k-34-ghz-16-core-processor-bx8071513700k",
+    "product_id": "Mm6p99",
+    "category": "cpu",
+    "rating": "User Ratings(130 Ratings, 4.8 Average)5 Star82%4 Star17%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071513700Ki7-13700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Raptor Lake",
+      "Core Family": "Raptor Lake",
+      "Socket": "LGA1700",
+      "Core Count": "16",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.4 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "Efficiency Core Clock": "2.5 GHz",
+      "Efficiency Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "24 MB",
+      "L3 Cache": "30 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$982.83",
+        "final_price": "$982.83",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.amazon.com/dp/B0BCF57FL5?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 3600X 3.8 GHz 6-Core Processor",
+    "url": "/product/3WYLrH/amd-ryzen-5-3600x-38-ghz-6-core-processor-100-100000022box",
+    "product_id": "3WYLrH",
+    "category": "cpu",
+    "rating": "User Ratings(200 Ratings, 4.9 Average)5 Star87%4 Star13%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 5 3600X100-100000022BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Matisse",
+      "Socket": "AM4",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "95 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-7700K 4.2 GHz Quad-Core Processor",
+    "url": "/product/VKx9TW/intel-core-i7-7700k-42ghz-quad-core-processor-bx80677i77700k",
+    "product_id": "VKx9TW",
+    "category": "cpu",
+    "rating": "User Ratings(303 Ratings, 4.7 Average)5 Star78%4 Star19%3 Star2%2 Star1%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80677I77700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Kaby Lake",
+      "Core Family": "Kaby Lake-S",
+      "Socket": "LGA1151",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "4.2 GHz",
+      "Performance Core Boost Clock": "4.5 GHz",
+      "L2 Cache": "1 MB",
+      "L3 Cache": "8 MB",
+      "TDP": "91 W",
+      "Integrated Graphics": "Intel HD Graphics 630",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$199.00",
+        "final_price": "$199.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B01MXSI216?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-13600K 3.5 GHz 14-Core Processor",
+    "url": "/product/LfNxFT/intel-core-i5-13600k-35-ghz-14-core-processor-bx8071513600k",
+    "product_id": "LfNxFT",
+    "category": "cpu",
+    "rating": "User Ratings(110 Ratings, 4.9 Average)5 Star89%4 Star9%3 Star1%2 Star1%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071513600Ki5-13600K",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Raptor Lake",
+      "Core Family": "Raptor Lake",
+      "Socket": "LGA1700",
+      "Core Count": "14",
+      "Thread Count": "20",
+      "Performance Core Clock": "3.5 GHz",
+      "Performance Core Boost Clock": "5.1 GHz",
+      "Efficiency Core Clock": "2.6 GHz",
+      "Efficiency Core Boost Clock": "3.9 GHz",
+      "L2 Cache": "20 MB",
+      "L3 Cache": "24 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$319.00",
+        "final_price": "$319.00",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BCDR9M33?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Threadripper 3970X 3.7 GHz 32-Core Processor",
+    "url": "/product/rkwkcf/amd-threadripper-3970x-37-ghz-32-core-processor-100-100000011wof",
+    "product_id": "rkwkcf",
+    "category": "cpu",
+    "rating": "User Ratings(8 Ratings, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000011WOF",
+      "Series": "AMD Threadripper",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Castle Peak",
+      "Socket": "sTRX4",
+      "Core Count": "32",
+      "Thread Count": "64",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.5 GHz",
+      "L2 Cache": "16 MB",
+      "L3 Cache": "128 MB",
+      "TDP": "280 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "512 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$1399.99",
+        "final_price": "$1399.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0815JJQQ8?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 7950X 4.5 GHz 16-Core Processor",
+    "url": "/product/22XJ7P/amd-ryzen-9-7950x-45-ghz-16-core-processor-100-100000514wof",
+    "product_id": "22XJ7P",
+    "category": "cpu",
+    "rating": "User Ratings(51 Ratings, 4.9 Average)5 Star92%4 Star8%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000514WOF",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "16",
+      "Thread Count": "32",
+      "Performance Core Clock": "4.5 GHz",
+      "Performance Core Boost Clock": "5.7 GHz",
+      "L2 Cache": "16 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "170 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "B&H",
+        "base_price": "$674.99",
+        "final_price": "$674.99",
+        "shipping": "+FREE s/h",
+        "availability": "Out of stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1723468-REG/amd_100_100000514wof_ryzen_9_7950x_4_5.html/BI/19488/KBID/11704"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i9-13900K 3 GHz 24-Core Processor",
+    "url": "/product/DhVmP6/intel-core-i9-13900k-3-ghz-24-core-processor-bx8071513900k",
+    "product_id": "DhVmP6",
+    "category": "cpu",
+    "rating": "User Ratings(68 Ratings, 4.8 Average)5 Star81%4 Star18%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8071513900Ki9-13900K",
+      "Series": "Intel Core i9",
+      "Microarchitecture": "Raptor Lake",
+      "Core Family": "Raptor Lake",
+      "Socket": "LGA1700",
+      "Core Count": "24",
+      "Thread Count": "32",
+      "Performance Core Clock": "3 GHz",
+      "Performance Core Boost Clock": "5.8 GHz",
+      "Efficiency Core Clock": "2.2 GHz",
+      "Efficiency Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "32 MB",
+      "L3 Cache": "36 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 770",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "10 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$599.88",
+        "final_price": "$599.88",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BCF54SR1?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 3900X 3.8 GHz 12-Core Processor",
+    "url": "/product/tLCD4D/amd-ryzen-9-3900x-36-ghz-12-core-processor-100-100000023box",
+    "product_id": "tLCD4D",
+    "category": "cpu",
+    "rating": "User Ratings(281 Ratings, 4.9 Average)5 Star91%4 Star8%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 9 3900X100-100000023BOX",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 2",
+      "Core Family": "Matisse",
+      "Socket": "AM4",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "4.6 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "7 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 2700X 3.7 GHz 8-Core Processor",
+    "url": "/product/bddxFT/amd-ryzen-7-2700x-37ghz-8-core-processor-yd270xbgafbox",
+    "product_id": "bddxFT",
+    "category": "cpu",
+    "rating": "User Ratings(358 Ratings, 4.9 Average)5 Star89%4 Star11%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "YD270XBGAFBOX",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen+",
+      "Core Family": "Pinnacle Ridge",
+      "Socket": "AM4",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.3 GHz",
+      "L2 Cache": "4 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "105 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "12 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-10700K 3.8 GHz 8-Core Processor",
+    "url": "/product/yhxbt6/intel-core-i7-10700k-38-ghz-8-core-processor-bx8070110700k",
+    "product_id": "yhxbt6",
+    "category": "cpu",
+    "rating": "User Ratings(104 Ratings, 4.8 Average)5 Star85%4 Star14%3 Star1%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8070110700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Comet Lake",
+      "Core Family": "Comet Lake",
+      "Socket": "LGA1200",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "5.1 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "16 MB",
+      "TDP": "125 W",
+      "Integrated Graphics": "Intel UHD Graphics 630",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$380.99",
+        "final_price": "$380.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B086ML4XSB?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-9400F 2.9 GHz 6-Core Processor",
+    "url": "/product/T47v6h/intel-core-i5-9400f-29-ghz-6-core-processor-bx80684i59400f",
+    "product_id": "T47v6h",
+    "category": "cpu",
+    "rating": "User Ratings(48 Ratings, 4.4 Average)5 Star50%4 Star38%3 Star12%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80684I59400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Coffee Lake Refresh",
+      "Core Family": "Coffee Lake Refresh",
+      "Socket": "LGA1151",
+      "Core Count": "6",
+      "Thread Count": "6",
+      "Performance Core Clock": "2.9 GHz",
+      "Performance Core Boost Clock": "4.1 GHz",
+      "L2 Cache": "1.5 MB",
+      "L3 Cache": "9 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$99.99",
+        "final_price": "$99.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B07MRCGQQ4?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 9600 3.8 GHz 6-Core Processor",
+    "url": "/product/QmqNnQ/amd-ryzen-5-9600-38-ghz-6-core-processor-100-100000718box",
+    "product_id": "QmqNnQ",
+    "category": "cpu",
+    "rating": "User Ratings(1 Rating, 5.0 Average)5 Star100%4 Star0%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000718BOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen 5",
+      "Core Family": "Granite Ridge",
+      "Socket": "AM5",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "3.8 GHz",
+      "Performance Core Boost Clock": "5.2 GHz",
+      "L2 Cache": "6 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "192 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "4 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Newegg",
+        "base_price": "$249.99",
+        "final_price": "$249.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/p/274-000M-00254?item=274-000M-00254"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$311.72",
+        "final_price": "$311.72",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F75855-amd-ryzen-5-9600-processor-3-8-ghz-32-mb-l3-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 7 7700 3.6 GHz 8-Core OEM/Tray Processor",
+    "url": "/product/zrRnTW/amd-ryzen-7-7700-36-ghz-8-core-oemtray-processor-100-000000592",
+    "product_id": "zrRnTW",
+    "category": "cpu",
+    "rating": "User Ratings(3 Ratings, 4.7 Average)5 Star67%4 Star33%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-000000592",
+      "Series": "AMD Ryzen 7",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "8",
+      "Thread Count": "16",
+      "Performance Core Clock": "3.6 GHz",
+      "Performance Core Boost Clock": "5.3 GHz",
+      "L2 Cache": "8 MB",
+      "L3 Cache": "32 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "No",
+      "Packaging": "OEM/Tray",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$239.98",
+        "final_price": "$239.98",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0C3T39N6P?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$243.30",
+        "final_price": "$243.30",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F75865-amd-ryzen-7-7700-processor-3-8-ghz-32-mb-l3-tray.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i7-6700K 4 GHz Quad-Core Processor",
+    "url": "/product/tdmxFT/intel-cpu-bx80662i76700k",
+    "product_id": "tdmxFT",
+    "category": "cpu",
+    "rating": "User Ratings(508 Ratings, 4.9 Average)5 Star91%4 Star9%3 Star0%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80662I76700K",
+      "Series": "Intel Core i7",
+      "Microarchitecture": "Skylake",
+      "Core Family": "Skylake-S",
+      "Socket": "LGA1151",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "4 GHz",
+      "Performance Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "1 MB",
+      "L3 Cache": "8 MB",
+      "TDP": "91 W",
+      "Integrated Graphics": "Intel HD Graphics 530",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "No",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "No",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$205.57",
+        "final_price": "$205.57",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B012M8LXQW?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 9 7900 3.7 GHz 12-Core Processor",
+    "url": "/product/P3cG3C/amd-ryzen-9-7900-36-ghz-12-core-processor-100-100000590box",
+    "product_id": "P3cG3C",
+    "category": "cpu",
+    "rating": "User Ratings(20 Ratings, 4.8 Average)5 Star90%4 Star5%3 Star0%2 Star0%1 Star5%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "100-100000590BOX",
+      "Series": "AMD Ryzen 9",
+      "Microarchitecture": "Zen 4",
+      "Core Family": "Raphael",
+      "Socket": "AM5",
+      "Core Count": "12",
+      "Thread Count": "24",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "5.4 GHz",
+      "L2 Cache": "12 MB",
+      "L3 Cache": "64 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "Yes",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "5 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$311.18",
+        "final_price": "$311.18",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0BMQK718H?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$405.19",
+        "final_price": "$405.19",
+        "shipping": "+FREE s/h",
+        "availability": "Available soon",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F42459-amd-ryzen-9-7900-3-7ghz-5-4-turbo-12-core-am5-desktop-processor-boxed.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "AMD Ryzen 5 3400G 3.7 GHz Quad-Core Processor",
+    "url": "/product/XP6qqs/amd-ryzen-5-3400g-37-ghz-quad-core-processor-ryzen-5-3400g",
+    "product_id": "XP6qqs",
+    "category": "cpu",
+    "rating": "User Ratings(56 Ratings, 4.8 Average)5 Star84%4 Star14%3 Star2%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "AMD",
+      "Part #": "Ryzen 5 3400GYD3400C5FHBOX",
+      "Series": "AMD Ryzen 5",
+      "Microarchitecture": "Zen+",
+      "Core Family": "Picasso",
+      "Socket": "AM4",
+      "Core Count": "4",
+      "Thread Count": "8",
+      "Performance Core Clock": "3.7 GHz",
+      "Performance Core Boost Clock": "4.2 GHz",
+      "L2 Cache": "2 MB",
+      "L3 Cache": "4 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Radeon Vega 11",
+      "Maximum Supported Memory": "64 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "12 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes"
+    },
+    "prices": [],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core Ultra 5 225 3.3 GHz 10-Core Processor",
+    "url": "/product/tFtkcf/intel-core-ultra-5-225-33-ghz-10-core-processor-bx80768225",
+    "product_id": "tFtkcf",
+    "category": "cpu",
+    "rating": "",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX80768225",
+      "Series": "Intel Core Ultra 5",
+      "Microarchitecture": "Arrow Lake",
+      "Core Family": "Arrow Lake",
+      "Socket": "LGA1851",
+      "Core Count": "10",
+      "Thread Count": "10",
+      "Performance Core Clock": "3.3 GHz",
+      "Performance Core Boost Clock": "4.9 GHz",
+      "Efficiency Core Clock": "2.7 GHz",
+      "Efficiency Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "22 MB",
+      "L3 Cache": "20 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "Intel Xe",
+      "Maximum Supported Memory": "256 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "3 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "No"
+    },
+    "prices": [
+      {
+        "vendor": "Amazon",
+        "base_price": "$179.98",
+        "final_price": "$179.98",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.amazon.com/dp/B0DT7DXXJT?tag=pcpapi-20&linkCode=ogi&th=1&psc=1&language=en_US"
+      },
+      {
+        "vendor": "B&H",
+        "base_price": "$179.98",
+        "final_price": "$179.98",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.bhphotovideo.com/c/product/1860687-REG/intel_bx80768225_core_ultra_5_225.html/BI/19488/KBID/11704"
+      },
+      {
+        "vendor": "Newegg",
+        "base_price": "$194.99",
+        "final_price": "$194.99",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.newegg.com/intel-core-ultra-5-225-arrow-lake-lga-1851-desktop-cpu-processor/p/N82E16819118577?item=N82E16819118577"
+      },
+      {
+        "vendor": "MemoryC",
+        "base_price": "$243.40",
+        "final_price": "$243.40",
+        "shipping": "+FREE s/h",
+        "availability": "In stock",
+        "buy_url": "https://www.awin1.com/cread.php?awinmid=91785&awinaffid=127079&ued=https%3A%2F%2Fwww.memoryc.com%2F73880-intel-core-ultra-5-225-processor-20-mb-smart-cache-box.html"
+      }
+    ],
+    "image_urls": []
+  },
+  {
+    "name": "Intel Core i5-11400F 2.6 GHz 6-Core Processor",
+    "url": "/product/qp2WGX/intel-core-i5-11400f-26-ghz-6-core-processor-bx8070811400f",
+    "product_id": "qp2WGX",
+    "category": "cpu",
+    "rating": "User Ratings(24 Ratings, 4.6 Average)5 Star67%4 Star25%3 Star8%2 Star0%1 Star0%",
+    "specs": {
+      "Manufacturer": "Intel",
+      "Part #": "BX8070811400F",
+      "Series": "Intel Core i5",
+      "Microarchitecture": "Rocket Lake",
+      "Core Family": "Rocket Lake-S",
+      "Socket": "LGA1200",
+      "Core Count": "6",
+      "Thread Count": "12",
+      "Performance Core Clock": "2.6 GHz",
+      "Performance Core Boost Clock": "4.4 GHz",
+      "L2 Cache": "3 MB",
+      "L3 Cache": "12 MB",
+      "TDP": "65 W",
+      "Integrated Graphics": "None",
+      "Maximum Supported Memory": "128 GB",
+      "ECC Support": "No",
+      "Includes Cooler": "Yes",
+      "Packaging": "Boxed",
+      "Lithography": "14 nm",
+      "Includes CPU Cooler": "Yes",
+      "Simultaneous Multithreading": "Yes: Hyper-Threading"
+    },
+    "prices": [],
+    "image_urls": []
+  }
+]
